@@ -1,19 +1,22 @@
-# Flutter Learning Roadmap - My Workdays
+# Projects
 
-A beginner-focused learning roadmap. **You build each project yourself**—no solutions provided. Each project teaches skills that map directly to rebuilding My Workdays in Flutter.
+17 small projects to work through. Each folder has a README describing what to build and what to learn.
 
-## 📖 How to Use
+## 📦 Setting up a project
 
-1. Work through projects 1–17 in order
-2. Each folder has a README describing what to learn and build
-3. Run `flutter run` frequently to test your app
-4. Move to the next project only when comfortable with the current one
-5. After Project 17, combine everything into the full My Workdays app
+Folder names start with numbers, so `flutter create .` fails (Dart package names can't start with a digit). Use `--project-name` instead:
 
-## ✅ Project List
+```powershell
+cd projects\01_hello_flutter
+flutter create --project-name hello_flutter .
+```
 
-- [ ] [1. Hello Flutter](01_hello_flutter/README.md)
-- [ ] [2. Widgets & Layout](02_widgets_layout/README.md)
+Strip the number prefix for the package name (e.g. `hello_flutter`, `widgets_layout`).
+
+## ✅ Project list
+
+- [x] [1. Hello Flutter](01_hello_flutter/README.md)
+- [x] [2. Widgets & Layout](02_widgets_layout/README.md)
 - [ ] [3. Buttons & Interaction](03_buttons_interaction/README.md)
 - [ ] [4. App Shell & Navigation](04_app_shell_navigation/README.md)
 - [ ] [5. Theme Switching](05_theme_switching/README.md)
@@ -32,5 +35,5 @@ A beginner-focused learning roadmap. **You build each project yourself**—no so
 
 ## 🔗 Reference
 
-- [FLUTTER_REBUILD.md](../FLUTTER_REBUILD.md) - Full My Workdays spec
+- [FLUTTER_REBUILD.md](../FLUTTER_REBUILD.md) – full spec
 - [My Workingdays Godot](https://github.com/Vandreic/MyWorkingdays-Godot) - Original app

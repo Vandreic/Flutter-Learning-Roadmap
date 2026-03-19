@@ -1,0 +1,69 @@
+---
+description: Generate commit summary and description from diff (manually invoked)
+alwaysApply: false
+---
+
+# GenerateCommit
+
+When this rule is active, generate commit message suggestions from the current changes. **Do not run any git commit commands**—only output text for the user to copy.
+
+## 1. Get the diff
+
+- **If there are uncommitted changes**: Use `git diff HEAD` (staged + unstaged) or `git status` to see what will be committed.
+- **If working tree is clean** (e.g. new branch, nothing staged): Use `git diff main...HEAD` or `git diff main` to compare the current branch with `main`.
+- If the user attaches `@Commit` or `@Branch`, use that context as well.
+
+## 2. Output format
+
+### Commit summaries (5 options)
+
+Provide **5** possible one-line summaries. Each must be **≤ 50 characters**. Before outputting, verify each summary length (e.g. `"Add dark mode toggle".length` → 20 ✓).
+
+### Commit descriptions (2–3 options)
+
+Provide **2–3** descriptions as bullet lists using `-`. Each description should cover the full diff. When there are many changes, group them into categories:
+
+```
+Category name:
+- Change 1
+- Change 2
+
+Another category:
+- Change 3
+- Change 4
+```
+
+Use categories when the diff spans multiple logical areas (e.g. docs, features, fixes). For small diffs, a single flat bullet list is fine.
+
+## 3. Example output
+
+```
+## Commit summaries (pick one, max 50 chars)
+
+1. Add dark mode toggle to settings (32 chars)
+2. Refactor auth flow for token refresh (35 chars)
+3. Fix null safety in user profile loader (38 chars)
+4. Update README with setup instructions (37 chars)
+5. Bump dependencies and fix linter warnings (40 chars)
+
+## Commit descriptions (pick one)
+
+**Option A:**
+- Add dark mode toggle in settings screen
+- Allow switching between light and dark themes
+
+**Option B (with categories):**
+Settings:
+- Add dark mode toggle
+- Persist theme preference
+
+Auth:
+- Refactor token refresh flow
+- Auto-renew expired tokens without re-login
+```
+
+
+## 4. Do not
+
+- Run `git commit`, `git push`, or any command that modifies git state
+- Suggest summaries over 50 characters

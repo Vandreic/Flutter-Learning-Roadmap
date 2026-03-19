@@ -8,10 +8,10 @@ An app that displays **"Hello Flutter"** in the center of the screen. Structure 
 
 ### 📋 Checklist
 
-- [ ] Create a new project with `flutter create`
-- [ ] Display "Hello Flutter" centered on screen
-- [ ] Use `MaterialApp` → `Scaffold` → `Center` → `Text`
-- [ ] Understand the role of each widget
+- [x] Create a new project with `flutter create`
+- [x] Display "Hello Flutter" centered on screen
+- [x] Use `MaterialApp` → `Scaffold` → `Center` → `Text`
+- [x] Understand the role of each widget
 
 ## 📚 What to Learn
 

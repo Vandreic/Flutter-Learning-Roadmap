@@ -8,11 +8,11 @@ A screen with a vertical stack of widgets: a title, a subtitle, and spacing betw
 
 ### 📋 Checklist
 
-- [ ] Create a screen with a vertical stack (title + subtitle)
-- [ ] Use `Column` and `Row` for layout
-- [ ] Add spacing with `Padding` and `SizedBox`
-- [ ] Experiment with `Container` and `Expanded`
-- [ ] Understand the role of each layout widget
+- [x] Create a profile information screen
+- [x] Use `Column` and `Row` for layout
+- [x] Add spacing with `Padding` and `SizedBox`
+- [x] Experiment with `Container` and `Expanded`
+- [x] Understand the role of each layout widget
 
 ## 📚 What to Learn
 
