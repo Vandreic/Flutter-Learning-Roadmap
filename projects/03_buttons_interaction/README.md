@@ -8,11 +8,11 @@ A screen with a button and a number displayed on screen. When the user taps the 
 
 ### 📋 Checklist
 
-- [ ] Create a screen with a number and a button
-- [ ] Use `StatefulWidget` for mutable state
-- [ ] Call `setState` when the button is tapped
-- [ ] Display the incremented value
-- [ ] Understand `StatelessWidget` vs `StatefulWidget`
+- [x] Create a screen with a number and a button
+- [x] Use `StatefulWidget` for mutable state
+- [x] Call `setState` when the button is tapped
+- [x] Display the incremented value
+- [x] Understand `StatelessWidget` vs `StatefulWidget`
 
 ## 📚 What to Learn
 

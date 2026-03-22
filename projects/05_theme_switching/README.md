@@ -4,17 +4,14 @@
 
 ## 🎯 What to Build
 
-Extend a basic app (e.g. from Project 4) with a Settings screen (icon in app bar). Add a toggle or dropdown for light/dark theme. The selected theme should persist across app restarts. Use `shared_preferences` or similar for storage.
-
-> **Note:** You will learn persistence in Project 6. For now, you can use in-memory state and add persistence when you do Project 6, or add `shared_preferences` now.
+Extend a basic app (e.g. from Project 4) with a Settings screen (icon in app bar). Add a toggle or dropdown for light/dark theme.
 
 ### 📋 Checklist
 
-- [ ] Add a Settings screen accessible from the app bar
-- [ ] Add a light/dark theme toggle or dropdown
-- [ ] Use `ThemeData` with `MaterialApp.theme` and `MaterialApp.darkTheme`
-- [ ] Persist the selected theme across app restarts (or add in Project 6)
-- [ ] Understand `ThemeMode` (.light, .dark, .system)
+- [x] Add a Settings screen accessible from the app bar
+- [x] Add a light/dark theme toggle or dropdown
+- [x] Use `ThemeData` with `MaterialApp.theme` and `MaterialApp.darkTheme`
+- [x] Understand `ThemeMode` (.light, .dark, .system)
 
 ## 📚 What to Learn
 
@@ -23,7 +20,6 @@ Extend a basic app (e.g. from Project 4) with a Settings screen (icon in app bar
 | `ThemeData` | Defines colors, typography, etc. |
 | `MaterialApp.theme` and `MaterialApp.darkTheme` | Light and dark themes |
 | `ThemeMode` | `.light`, `.dark`, or `.system` |
-| Reading and writing a simple preference | Persist theme (e.g. "light"/"dark" string) |
 
 ## 🏗️ Why This Matters
 

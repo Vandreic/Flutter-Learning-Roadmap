@@ -17,9 +17,9 @@ Strip the number prefix for the package name (e.g. `hello_flutter`, `widgets_lay
 
 - [x] [1. Hello Flutter](01_hello_flutter/README.md)
 - [x] [2. Widgets & Layout](02_widgets_layout/README.md)
-- [ ] [3. Buttons & Interaction](03_buttons_interaction/README.md)
-- [ ] [4. App Shell & Navigation](04_app_shell_navigation/README.md)
-- [ ] [5. Theme Switching](05_theme_switching/README.md)
+- [x] [3. Buttons & Interaction](03_buttons_interaction/README.md)
+- [x] [4. App Shell & Navigation](04_app_shell_navigation/README.md)
+- [x] [5. Theme Switching](05_theme_switching/README.md)
 - [ ] [6. Local Persistence](06_local_persistence/README.md)
 - [ ] [7. Text Input & Forms](07_text_input_forms/README.md)
 - [ ] [8. Form Validation](08_form_validation/README.md)
